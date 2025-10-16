@@ -1,0 +1,280 @@
+.body {
+    background-color: #14002D;
+    padding: 0%;
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.home-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-bar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px;
+    font-size: 18px;
+    color: white;
+    position: fixed;
+    background-color: #14002D;
+    z-index: 1000;
+}
+
+.nav-icon a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    color: white;
+    text-decoration: none;
+}
+
+.nav-items {
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+    align-items: center;
+
+}
+
+.nav-items a {
+    color: white;
+    text-decoration: none;
+}
+
+.sign-button {
+    width: 100px;
+    height: 40px;
+    background: none;
+    color: white;
+    font-size: 18px;
+    border: 2px solid;
+}
+
+.home-body-2 {
+    padding-top: 80px;
+    display: flex;
+    flex-direction: row;
+}
+
+.home-text {
+    position: relative;
+    display: inline-block;
+    display: flex;
+    justify-content: center;
+}
+
+.home-eclipse {
+    width: 100%;
+    height: auto;
+}
+
+.home-title {
+    position: absolute;
+    color: white;
+    top: 40%;
+    left: 15%;
+    font-size: 140px;
+}
+
+.home-arrow {
+    position: absolute;
+    height: 20%;
+    top: 15%;
+    left: 65%;
+}
+
+.home-text-2 {
+    color: white;
+    padding: 20px;
+    margin-left: 60px;
+    font-size: 50px;
+    opacity: 0.6;
+    width: 80%;
+}
+
+.home-explore-div {
+    width: 100%;
+    padding: 20px;
+}
+
+.explore-button {
+    width: 200px;
+    height: 50px;
+    background: none;
+    color: white;
+    font-size: 18px;
+    border: 2px solid;
+    margin-left: 20px;
+}
+
+.explore-arrow {
+    width: 70px;
+    height: 70px;
+}
+
+.home-explore-div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+}
+
+.phone-img {
+    padding-top: 20px;
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.left-container {
+    width: 100%;
+}
+
+.bottom-images {
+    background-color: #240050;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    height: 100px;
+}
+
+.bottom-container {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+
+}
+
+
+
+.one-list {
+    padding: 20px;
+}
+
+.footer-list {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding-right: 20px;
+
+}
+
+.list-title {
+    color: #C23893;
+    padding-bottom: 10px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.list-text {
+    padding-bottom: 10px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.boooottom-footer {
+    background-color: #C23893;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    padding: 10px 40px;
+    justify-content: space-between;
+    font-size: 20px;
+}
+
+.home-icns {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+
+}
+
+.rights {
+    color: white;
+}
+
+.home-icons {
+    color: white;
+    font-size: 24px;
+    justify-content: space-between;
+}
+
+main {
+    flex: 1;
+}
+
+.nav-it:hover {
+    text-decoration: underline;
+
+}
+
+.home-explore-features {
+    display: flex;
+    color: #14002D;
+    flex-direction: row;
+    padding: 100px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.home-explore-left-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    width: 50%;
+    height: 100%;
+    position: relative;
+}
+
+.home-explore-img {
+    height: 750px;
+}
+
+.home-explore-title-style {
+    font-weight: bold;
+    color: white;
+}
+
+.home-explore-text {
+    display: flex;
+    flex-direction: row;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.home-explore-button {
+    border: 2px solid white;
+    background: #14002D;
+    color: white;
+    font-size: 50px;
+    position: absolute;
+    top: 100%;
+    left: 40%;
+}
+
+.asked-question {
+    display: flex;
+    flex-direction: row;
+    padding: 80px;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.questions {
+    width: 65%;
+}
+
+.details-class {
+    font-size: 30px;
+    padding-bottom: 20px;
+}

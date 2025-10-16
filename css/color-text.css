@@ -1,0 +1,21 @@
+.title-style {
+    color: white;
+    font-size: 50px;
+}
+
+.subtitle-style {
+    color: white;
+    font-size: large;
+}
+
+.card-title {
+    text-align: center;
+    font-size: 30px;
+    color: white;
+}
+
+.text-style {
+    font-size: 22px;
+    opacity: 0.7;
+    color: white;
+}

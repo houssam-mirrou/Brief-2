@@ -1,0 +1,119 @@
+.about-body {
+    padding-top: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.testemonials {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.testi-title-style {
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-size: 50px;
+}
+
+.testi-title-style-2 {
+    padding: 20px;
+    font-size: large;
+    display: flex;
+    text-align: center;
+    width: 60%;
+    color: white;
+    opacity: 0.6;
+}
+
+.testi-image-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.about-image-style {
+    position: relative;
+}
+
+.about-img {
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 80%, rgba(0, 0, 0, 0) 100%);
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 80%, rgba(0, 0, 0, 0) 100%);
+}
+
+.name-self {
+    position: absolute;
+    top: 80%;
+    left: 20px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    flex-direction: column;
+}
+
+.play-pause {
+    position: absolute;
+    left: 50%;
+    top: 70%;
+}
+
+.name {
+    padding-bottom: 8px;
+}
+
+.last-name {
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    padding-bottom: 8px;
+}
+
+.subname {
+    font-weight: lighter;
+    color: white;
+    opacity: 0.8;
+}
+
+.name-ending {
+    font-weight: lighter;
+    color: white;
+    opacity: 0.8;
+}
+
+.about-us {
+    padding-top: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.abt-us {
+    color: #962F79;
+    font-weight: bold;
+}
+
+.team {
+    color: white;
+    font-weight: bold;
+    font-size: 50px;
+}
+
+.abt-subtext {
+    color: white;
+    opacity: 0.6;
+}
+
+.map {
+    padding: 20px;
+}
+
+.about-eclipse {
+    position: absolute;
+    top: 10%;
+    left: 35%;
+}

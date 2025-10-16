@@ -1,0 +1,286 @@
+.services-body {
+    padding-top: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.services-first-title {
+    padding-top: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 18px;
+    align-items: center;
+    color: white;
+}
+
+.first-title {
+    font-weight: bold;
+    font-size: 50px;
+}
+
+.first-subtitle {
+    text-align: center;
+    width: 60%;
+    opacity: 0.7;
+}
+
+.wallet-eye-doc {
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 30px;
+}
+
+.one-item {
+    display: flex;
+    flex-direction: column;
+    width: 23%;
+    border: 2px solid #C23893;
+    border-radius: 3%;
+    padding: 40px;
+    padding-bottom: 70px;
+}
+
+.wallet-title-1 {
+    color: white;
+    font-size: 30px;
+    padding-top: 10px;
+    padding-bottom: 30px;
+}
+
+.icon-n-text-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+}
+
+.wallet-title {
+    text-align: center;
+    font-size: 30px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.wallet-sub-title {
+    font-size: 22px;
+    opacity: 0.7;
+    text-align: center;
+}
+
+.services-features {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+}
+
+.services-features-star-phone {
+    position: relative;
+    width: 50%;
+    height: 500px;
+}
+
+.services-phone {
+    display: flex;
+    position: absolute;
+    z-index: 2;
+    top: 10%;
+    left: 30%;
+}
+
+.big-star {
+    position: absolute;
+    left: 70%;
+}
+.medium-star {
+    position: absolute;
+    top:90%;
+    left: 10%;
+}
+.small-star {
+    position: absolute;
+    top:95%;
+    left: 78%;
+}
+
+
+.services-eclipse {
+    position: absolute;
+    z-index: 0;
+}
+
+.circles {
+    position: absolute;
+    z-index: 1;
+    top:-12%;
+    left: -8%;
+}
+
+.features-title {
+    color: #C23893;
+    font-size: 24px;
+
+}
+
+.features-subtitle {
+    font-weight: bold;
+    font-size: 50px;
+    color: white;
+}
+
+.features-sub-subtitle {
+    font-size: 22px;
+    color: white;
+
+}
+
+.features-text {
+    font-size: 22px;
+    opacity: 0.6;
+    color: white;
+}
+
+.features {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding: 30px;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.invite-members {
+    padding: 40px;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+}
+
+.invite-left-column {
+    display: flex;
+    flex-direction: column;
+    width: 35%;
+}
+
+.invite-title {
+    font-size: 50px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.invite-subtitle {
+    font-size: 22px;
+    opacity: 0.6;
+    padding: 10px;
+    padding-bottom: 60px;
+}
+
+.services-explore-button {
+    width: 200px;
+    height: 50px;
+    background: none;
+    color: white;
+    font-size: 18px;
+    border: 2px solid;
+    margin-left: 10px;
+}
+
+.invite-right-column {
+    width: 38%;
+}
+
+.make-every-step-block {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 80px;
+    padding:30px;
+    padding-bottom: a100px;
+}
+
+.make-title {
+    font-size: 50px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.make-title-subtext {
+    font-size: 22px;
+    opacity: 0.6;
+    padding: 10px;
+    padding-bottom: 180px;
+}
+
+.first-line {
+    display: flex;
+    flex-direction: row;
+}
+
+.make-card {
+    display: flex;
+    flex-direction: column;
+    padding: 80px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.make-card-1 {
+    display: flex;
+    flex-direction: column;
+    padding: 80px;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #C23893;
+    border-top: none;
+    border-left: none;
+}
+
+.make-card-2 {
+    display: flex;
+    flex-direction: column;
+    padding: 80px;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #C23893;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+.make-card-3 {
+    display: flex;
+    flex-direction: column;
+    padding: 80px;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #C23893;
+    border-top: none;
+    border-left: none;
+    border-bottom: none;
+}
+
+.card-title {
+    font-size: 30px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.card-title-text {
+    text-align: center;
+    opacity: 0.6;
+}
+
+.folder-heart {
+  position: relative;
+  display: inline-block;
+}
+
